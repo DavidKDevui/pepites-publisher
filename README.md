@@ -1,6 +1,8 @@
 # Pépites Publisher
 
-Outil personnel (non public) qui publie les Shorts de la chaîne « David | Freelance Developer » via l'API YouTube Data v3. Règles de confidentialité : [PRIVACY.md](PRIVACY.md).
+Outil personnel (non public) qui publie les Shorts de la chaîne « David | Freelance Developer » via l'API YouTube Data v3. Utilise les **Services API YouTube** ([Conditions d'utilisation de YouTube](https://www.youtube.com/t/terms), [Règles de confidentialité de Google](https://policies.google.com/privacy)).
+
+**[Règles de confidentialité](PRIVACY.md)** · **[Conditions d'utilisation](TERMS.md)**
 
 Publie un short sur YouTube directement par l'API Data v3 (pas d'intermédiaire, fichier d'origine),
 avec titre, description, **tous les tags**, **miniature**, catégorie, langue, « pas pour les enfants », date programmée.
